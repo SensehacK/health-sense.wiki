@@ -8,11 +8,11 @@
 
 # Team 4
 
-Abbas Shamshi ()
-Endri Zylali (ez82613n@pace.edu)
-Kautilya Save(ks31414n@pace.edu)
-Manasi Tayade (mt95310n@pace.edu)
-Rushikesh Nage (rn30204n@pace.edu)
+* Abbas Shamshi (as...n@pace.edu)
+* Endri Zylali (ez82613n@pace.edu)
+* Kautilya Save (ks31414n@pace.edu)
+* Manasi Tayade (mt95310n@pace.edu)
+* Rushikesh Nage (rn30204n@pace.edu)
 ***
 # APP DESCRIPTION
 
