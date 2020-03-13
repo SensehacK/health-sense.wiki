@@ -41,8 +41,8 @@
 ***
 # PRESENTATION
 ### Semester I
-*[Presentation 1](https://drive.google.com/file/d/1T1vvxS22-QQpd49Q7RxkFNwG-hVnnfZb/view?usp=sharing)
-*[Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)
+[Presentation 1](https://drive.google.com/file/d/1T1vvxS22-QQpd49Q7RxkFNwG-hVnnfZb/view?usp=sharing)</br>
+[Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)
 
 
 
