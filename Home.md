@@ -1,8 +1,8 @@
 
-# Health Well Being- 2019 CAPSTONE PROJECT
+# Health Well Being- 2019 Capstone Project
 ***
-### PACE UNIVERSITY GRADUATE PROGRAM - NEW YORK CITY
-### SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
+### Pace University Graduate Program - New York City
+### Seidenberg School of Computer Science and Information Systems
 
 ***
 
