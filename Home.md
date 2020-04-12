@@ -15,32 +15,32 @@
 * Rushikesh Nage
 ***
 
-# APP DESCRIPTION
+# App Description
 
 ***
-# IDEA PROPOSAL 
+# Idea Proposal 
 [Idea Proposal](https://docs.google.com/document/d/1VVHw_LQdFTDCdGlpyPXpz9PZ9qBjMmZLYSInS0Lc_M8/edit?usp=sharing)
 ***
-# INITIAL PRODUCT BACKLOG
+# Initial Product Backlog
 
 ***
-# TECHNOLOGY TOOLS AND PROJECT MANAGEMENT
+# Technology Tools and Project Management
 ***
-# ARCHITECTURE AND DESIGN
+# Architecture and Design
 ***
-# SPRINTS
+# Sprints
 
 ***
-# BURN DOWN CHARTS
+# Burn Down Charts
 
 ***
-# DEMO & RETROSPECTIVES
+# Demo & Retrospectives
 ***
 
-# CODE 
+# Code 
 
 ***
-# PRESENTATION
+# Presentation
 ### Semester I
 [Presentation 1](https://drive.google.com/file/d/1T1vvxS22-QQpd49Q7RxkFNwG-hVnnfZb/view?usp=sharing)<br/>
 [Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)
@@ -48,10 +48,10 @@
 
 
 ***
-# POSTER
+# Poster
 ***
 
-# COMMUNICATIONS 
+# Communications 
 * Weekly Meetings
 * Message through Facetime or Whatsapp group 
 
