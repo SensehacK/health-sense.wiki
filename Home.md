@@ -8,12 +8,13 @@
 
 # Team 4
 
-* Abbas Shamshi (as....n@pace.edu)
-* Endri Zylali (ez82613n@pace.edu)
-* Kautilya Save (ks31414n@pace.edu)
-* Manasi Tayade (mt95310n@pace.edu)
-* Rushikesh Nage (rn30204n@pace.edu)
+* Abbas Shamshi
+* Endri Zylali
+* Kautilya Save
+* Manasi Tayade
+* Rushikesh Nage
 ***
+
 # APP DESCRIPTION
 
 ***
@@ -30,7 +31,7 @@
 # SPRINTS
 
 ***
-# BURNDOWN CHARTS
+# BURN DOWN CHARTS
 
 ***
 # DEMO & RETROSPECTIVES
