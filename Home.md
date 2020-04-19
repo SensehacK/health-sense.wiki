@@ -12,7 +12,7 @@
 * Endri Zylali (Android Developer, Back-end Developer)
 * Kautilya Save (IOS Developer, Architecture)
 * Manasi Tayade (Business Analyst, Designer)
-* Rushikesh Nage(Project Manager, Scrum Master, Tester)
+* Rushikesh Nage(Project Manager, Scrum Master, QA Engineer)
 ***
 
 # App Description
