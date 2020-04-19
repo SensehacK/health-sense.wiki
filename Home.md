@@ -8,11 +8,11 @@
 
 # Team 4
 
-* Abbas Shamshi
-* Endri Zylali
-* Kautilya Save
-* Manasi Tayade
-* Rushikesh Nage
+* Abbas Shamshi (Front-end Developer, Database Designer)
+* Endri Zylali (Android Developer, Back-end Developer)
+* Kautilya Save (IOS Developer, Architecture)
+* Manasi Tayade (Business Analyst, Designer)
+* Rushikesh Nage(Project Manager, Scrum Master, Tester)
 ***
 
 # App Description
