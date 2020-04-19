@@ -56,7 +56,7 @@
   *  Accelerometer sensor access.
  * Bluetooth access for smartwatch access.
  * Read/Write access to Android wear API.
- *Authenticate with touch or face Google API, For Notifications, Notification access would be necessary
+ * Authenticate with touch or face Google API, For Notifications, Notification access would be necessary
    
 
 
