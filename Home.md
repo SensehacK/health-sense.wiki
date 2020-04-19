@@ -30,6 +30,36 @@
 ***
 
 # Technology Tools and Project Management
+### Project Management Implementations:
+ * Agile Methodologies
+ * Scrum Framework
+### Source Code Management: Github
+### SOftware Requirement:
+
+ * Browser: Mozilla Firefox 65+, Microsoft Edge, Google Chrome
+ * IDE: Xcode, Android Studio, Visual Studio Code
+ * Design: Sketch
+ * Assets: Adobe Photoshop, Illustrator
+ * Database: MySQL, Apache
+ * Version Control: Git Hosted on GitHub
+ * Project Management: Github Projects, JIRA, Things
+ * Documentation: Microsoft Word, PDF Expert
+
+### Usability Requirements:
+ #### For IOS:
+ *  Healthkit support on device.
+ *  Read/Write access to Apple Healthkit.
+ *  Apple Watch is necessary for watch app.
+ *  Touch ID or Face ID is required if the user want to have Biometric authentication.
+ 
+ #### FOr Android:
+  *  Accelerometer sensor access.
+ * Bluetooth access for smartwatch access.
+ * Read/Write access to Android wear API.
+ *Authenticate with touch or face Google API, For Notifications, Notification access would be necessary
+   
+
+
 ***
 # Architecture and Design
 ***
