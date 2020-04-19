@@ -22,7 +22,7 @@
 [Idea Proposal](https://docs.google.com/document/d/1VVHw_LQdFTDCdGlpyPXpz9PZ9qBjMmZLYSInS0Lc_M8/edit?usp=sharing)
 ***
 # Initial Product Backlog
-
+[Product Backlog](https://drive.google.com/open?id=1YjT6pKYABhiBbK1Nuems3JoRModUqnWP)
 ***
 # Technical Paper
 [Technical Paper](https://drive.google.com/open?id=1CM7JZFhEm-ZZJ7B_yWs-md6DPcLZhiWI)
