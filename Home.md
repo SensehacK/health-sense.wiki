@@ -34,7 +34,7 @@
  * Agile Methodologies
  * Scrum Framework
 ### Source Code Management: Github
-### SOftware Requirement:
+### Software Requirement:
 
  * Browser: Mozilla Firefox 65+, Microsoft Edge, Google Chrome
  * IDE: Xcode, Android Studio, Visual Studio Code
