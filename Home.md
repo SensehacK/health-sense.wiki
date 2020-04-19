@@ -24,6 +24,11 @@
 # Initial Product Backlog
 
 ***
+# Technical Paper
+[Technical Paper](https://drive.google.com/open?id=1CM7JZFhEm-ZZJ7B_yWs-md6DPcLZhiWI)
+
+***
+
 # Technology Tools and Project Management
 ***
 # Architecture and Design
@@ -52,6 +57,6 @@
 ***
 
 # Communications 
-* Weekly Meetings
+* Weekly Meetings on ZOOM
 * Message through Facetime or Whatsapp group 
 
