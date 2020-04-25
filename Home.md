@@ -62,6 +62,8 @@
 
 ***
 # Architecture and Design
+[Design Component](https://sketch.cloud/s/4WR0Z/v/aMaGqp/)
+
 ***
 # Sprints
 
