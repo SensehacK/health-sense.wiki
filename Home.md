@@ -66,10 +66,10 @@
 
 ***
 # Sprints
-[Sprint 1 Log]()
-[Sprint 2 Log]()
-[Sprint 3 Log]()
-[Sprint 4 Log]()
+[Sprint 1 Log]() </br>
+[Sprint 2 Log]() </br>
+[Sprint 3 Log]() </br>
+[Sprint 4 Log]() 
 
 ***
 # Burn Down Charts
