@@ -53,7 +53,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
  *  Apple Watch is necessary for watch app.
  *  Touch ID or Face ID is required if the user want to have Biometric authentication.
  
- #### FOr Android:
+ #### For Android:
   *  Accelerometer sensor access.
  * Bluetooth access for smartwatch access.
  * Read/Write access to Android wear API.
@@ -64,6 +64,8 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 # Architecture and Design
 [Design Component](https://sketch.cloud/s/4WR0Z/v/aMaGqp/)
+
+![Activity Diagram](https://github.com/SensehacK/health-sense/blob/master/design/architecture/exports/activityDiagram.png)
 
 ***
 # Sprints
