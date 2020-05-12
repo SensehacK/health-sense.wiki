@@ -80,7 +80,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 # Sprints
 [Sprint 1 Log](https://drive.google.com/file/d/1F16kjfZplPMz7y8hg3SoluN9EsIPPJck/view?usp=sharing) <br/>
 [Sprint 2 Log](https://drive.google.com/file/d/1xy-Tn5ME5Q0pP48CcvfWAjXuT9SwSPWH/view?usp=sharing) <br/>
-[Sprint 3 Log]() <br/>
+[Sprint 3 Log](https://drive.google.com/drive/folders/1vMy5dCQ4UCwCujtginV17pYYGylfMNtb) <br/>
 [Sprint 4 Log]() 
 
 ***
