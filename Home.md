@@ -18,6 +18,8 @@
 # App Description
 Smart mobile devices are one of the best gifts of technology! The most important characteristics of our era may be the transformation, transmission and dominion of information. We live in an information society where the leading role has been given to new technologies, especially those devoted to information. Undoubtedly, smart phones have made significant contribution in human life and progress. This advancement is to make life easy and to increase human comfort at home and at work. With a rapid increase in the health industry being challenging on human’s well-being this application grants an opportunity to its members to get instant access to important health plan information. It also minimizes the need to install multiple health app to track health information thus, providing the members to get all the information in one app at a glance. A cross platform application which works on both Android and iOS platform for the users to get all required notifications of their daily routine and workout therefore making it viable.
 
+[![App Screenshot](https://drive.google.com/uc?export=view&id=17rr5bZdzeUEKF9NO-1diqd7VWA55TbwC)](https://drive.google.com/file/d/17rr5bZdzeUEKF9NO-1diqd7VWA55TbwC/view?usp=sharing)
+
 ***
 # Idea Proposal 
 [Idea Proposal](https://docs.google.com/document/d/1VVHw_LQdFTDCdGlpyPXpz9PZ9qBjMmZLYSInS0Lc_M8/edit?usp=sharing)
