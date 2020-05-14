@@ -76,7 +76,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 # Architecture and Design
 [Design Component](https://sketch.cloud/s/4WR0Z/v/aMaGqp/)
 
-[Architecture Diagram](https://drive.google.com/file/d/1EVRu3y_ZFGvrKeJZ8JawiKvlpHoRTctX/view?usp=sharing)
+[Architecture](https://drive.google.com/file/d/1EVRu3y_ZFGvrKeJZ8JawiKvlpHoRTctX/view?usp=sharing)
 
 ***
 # Sprints
@@ -93,6 +93,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 
 # Code 
+[Semester 1](https://github.com/SensehacK/health-sense)
 
 ***
 # Presentation
