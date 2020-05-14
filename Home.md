@@ -91,7 +91,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 
 # Demo & Retrospectives
-[Semester-1 Demo]()
+[Semester-1 Demo](https://drive.google.com/file/d/1UtF0QcYmXlqvG0OCsrK-Cj0vYBsSy7xE/view?usp=sharing)
 
 ***
 
@@ -103,7 +103,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ### Semester I
 [Presentation 1](https://drive.google.com/file/d/1T1vvxS22-QQpd49Q7RxkFNwG-hVnnfZb/view?usp=sharing)<br/>
 [Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)<br/>
-[Presentation 3]()
+[Presentation 3](https://drive.google.com/open?id=17b4qaHiWxlWTr-B18URnVeWL4dpAsHdk)
 
 
 
