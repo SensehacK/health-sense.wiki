@@ -89,9 +89,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 [Sprint 4 Log]() 
 
 ***
-# Burn Down Charts
 
-***
 # Demo & Retrospectives
 
 ***
