@@ -83,10 +83,10 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 ***
 # Sprints
-[Sprint 1 Log](https://drive.google.com/file/d/1F16kjfZplPMz7y8hg3SoluN9EsIPPJck/view?usp=sharing) <br/>
-[Sprint 2 Log](https://drive.google.com/file/d/1xy-Tn5ME5Q0pP48CcvfWAjXuT9SwSPWH/view?usp=sharing) <br/>
-[Sprint 3 Log](https://drive.google.com/open?id=1uu2EetjJUXUAvhrr0meLUS5w4bqtlcXP) <br/>
-[Sprint 4 Log]() 
+[Sprint 1 Log](https://drive.google.com/file/d/1DToAUTbw5buIQhiIgvi7aeOpPacY7qvi/view?usp=sharing) <br/>
+[Sprint 2 Log](https://drive.google.com/file/d/1YhmoYqn0TK4Ueu35vtG3agpLhJvqg8TK/view?usp=sharing) <br/>
+[Sprint 3 Log](https://drive.google.com/file/d/1zvM_v9O1TzCVkRzqzBUr020XOr55ITRn/view?usp=sharing) <br/>
+[Sprint 4 Log](https://drive.google.com/file/d/1d6N4B-w1lAmscgHRKr7RajJf83ccAW1B/view?usp=sharing) 
 
 ***
 
@@ -101,7 +101,8 @@ Smart mobile devices are one of the best gifts of technology! The most important
 # Presentation
 ### Semester I
 [Presentation 1](https://drive.google.com/file/d/1T1vvxS22-QQpd49Q7RxkFNwG-hVnnfZb/view?usp=sharing)<br/>
-[Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)
+[Presentation 2](https://drive.google.com/open?id=1XORhM9zfUyYSiJKUJiHjInDBFTIl4giI)<br/>
+[Presentation 3]()
 
 
 
