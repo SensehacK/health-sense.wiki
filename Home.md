@@ -106,8 +106,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 
 ***
-# Poster
-***
+
 
 # Communications 
 * Weekly Meetings on ZOOM
