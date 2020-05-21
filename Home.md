@@ -7,17 +7,23 @@
 ***
 
 # Team 4
-<div>
-<img src=""  width="432" height="576" />
-<img src=""  width="432" height="576" />
-<img src=""  width="432" height="576" />
-<img src="" width="432" height="576" />
-<img src="" width="432" height="576" />
-</div>
+<div align = "center">
+
+<img src="https://via.placeholder.com/150C/"  width="150" height="150" />
+<img src="https://via.placeholder.com/150C/" width="150" height="150" />
+
+
+<a href="https://www.linkedin.com/in/kautilyasave/" target="_blank">
+<img src="https://media-exp1.licdn.com/dms/image/C5103AQHUxhr1KyuSjA/profile-displayphoto-shrink_200_200/0?e=1595462400&v=beta&t=t-PFQmSTU099PcR99ytdmS5qRX7IwW9fb_bwMuftIQ8" alt= "Kautilya" title="Kautilya Save (iOS Developer, Architecture)" width="150" height="150" />
+</a>
+
+<img src="https://via.placeholder.com/150C/"  width="150" height="150" />
+<img src="https://via.placeholder.com/150C/"  width="150" height="150" />
+
 
 * Abbas Shamshi (Front-end Developer, Database Designer)
 * Endri Zylali (Android Developer, Back-end Developer)
-* Kautilya Save (IOS Developer, Architecture)
+* Kautilya Save (iOS Developer, Architecture)
 * Manasi Tayade (Business Analyst, Designer)
 * Rushikesh Nage(Project Manager, Scrum Master, QA Engineer)
 ***
