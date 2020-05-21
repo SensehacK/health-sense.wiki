@@ -20,6 +20,8 @@
 <img src="https://via.placeholder.com/150C/"  width="150" height="150" />
 <img src="https://via.placeholder.com/150C/"  width="150" height="150" />
 
+</div>
+
 
 * Abbas Shamshi (Front-end Developer, Database Designer)
 * Endri Zylali (Android Developer, Back-end Developer)
