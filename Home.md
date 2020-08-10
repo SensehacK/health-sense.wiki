@@ -14,7 +14,7 @@
 
 
 <a href="https://www.linkedin.com/in/kautilyasave/" target="_blank">
-<img src="https://media-exp1.licdn.com/dms/image/C5103AQHUxhr1KyuSjA/profile-displayphoto-shrink_200_200/0?e=1595462400&v=beta&t=t-PFQmSTU099PcR99ytdmS5qRX7IwW9fb_bwMuftIQ8" alt= "Kautilya" title="Kautilya Save (iOS Developer, Architecture)" width="150" height="150" />
+<img src="https://media-exp1.licdn.com/dms/image/C5103AQHUxhr1KyuSjA/profile-displayphoto-shrink_200_200/0?e=1602720000&v=beta&t=cU_4teEJXiB4p3Ou0wl9i87DV3j1QQEYqQNpiEhUkes" alt= "Kautilya" title="Kautilya Save (iOS Developer, Architecture)" width="150" height="150" />
 </a>
 
 <img src="https://github.com/rtrend96/health-sense/blob/master/photo/man.jpg"  width="150" height="150" />
