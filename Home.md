@@ -125,8 +125,8 @@ Smart mobile devices are one of the best gifts of technology! The most important
 [Presentation 3](https://drive.google.com/open?id=1EuTt4ejg0ePqTHzgwXkQ7TiffPTiRzmZ)
 ***
 ### Semester II
-[Presentation 1]()<br/>
-[Presentation 2]()<br/>
+[Presentation 1](https://drive.google.com/file/d/1Kh90hXdrvZ4ScIbsuLr80_9kdtPCob2T/view?usp=sharing)<br/>
+[Presentation 2](https://drive.google.com/file/d/1TQxcFMwoXMDVaBxuVgOdMnt6lNMfiFYK/view?usp=sharing)<br/>
 [Presentation 3]()<br/>
 [Presentation 4]()<br/>
 ***
