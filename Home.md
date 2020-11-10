@@ -98,24 +98,27 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 ***
 # Sprints
+## Semester 1
 [Sprint 1 Log](https://drive.google.com/file/d/1DToAUTbw5buIQhiIgvi7aeOpPacY7qvi/view?usp=sharing) <br/>
 [Sprint 2 Log](https://drive.google.com/file/d/1YhmoYqn0TK4Ueu35vtG3agpLhJvqg8TK/view?usp=sharing) <br/>
 [Sprint 3 Log](https://drive.google.com/file/d/1zvM_v9O1TzCVkRzqzBUr020XOr55ITRn/view?usp=sharing) <br/>
 [Sprint 4 Log](https://drive.google.com/file/d/1d6N4B-w1lAmscgHRKr7RajJf83ccAW1B/view?usp=sharing) 
+
+## Semester 2
 
 ***
 
 # Demo 
 [Semester-1 Demo](https://drive.google.com/file/d/1UtF0QcYmXlqvG0OCsrK-Cj0vYBsSy7xE/view?usp=sharing) <br/>
 
-[Semester-2 Demo]
+[Semester-2 Demo] ()
 
 ***
 
 # Code 
 [Semester 1](https://github.com/SensehacK/health-sense) <br/>
 
-[Semester 2]
+[Semester 2]()
 
 ***
 # Presentation
