@@ -49,16 +49,6 @@ Smart mobile devices are one of the best gifts of technology! The most important
 [Technical Paper](https://drive.google.com/open?id=1CM7JZFhEm-ZZJ7B_yWs-md6DPcLZhiWI)
 
 ***
-# Calender
-
-### Semester I
-
-[FEBRUARY 2020](https://drive.google.com/file/d/15stY44FhLrzO954jjck_cBLxzSFnyHOD/view?usp=sharing)<br/>
-[MARCH 2020](https://drive.google.com/file/d/18xFgEfcK2egjqz-wgBxa3RtpdhK1NPbs/view?usp=sharing)<br/>
-[APRIL 2020](https://drive.google.com/file/d/1YmA7XLxdn2njxsYOWUeopHFur-v_OO6F/view?usp=sharing)<br/>
-[MAY 2020](https://drive.google.com/file/d/1JefLx8oKGYS1q7YtaqId2m36QDCmk6jc/view?usp=sharing)<br/>
-
-***
 # Technology Tools and Project Management
 ### Project Management Implementations:
  * Agile Methodologies
