@@ -110,8 +110,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 # Demo 
 [Semester-1 Demo](https://drive.google.com/file/d/1UtF0QcYmXlqvG0OCsrK-Cj0vYBsSy7xE/view?usp=sharing) <br/>
-
-[Semester-2 Demo] ()
+[Semester-2 Demo]()
 
 ***
 
