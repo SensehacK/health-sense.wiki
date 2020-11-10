@@ -106,6 +106,13 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 ## Semester 2
 
+[Sprint 1 Log]() <br/>
+[Sprint 2 Log]() <br/>
+[Sprint 3 Log]() <br/>
+[Sprint 4 Log]()
+
+
+
 ***
 
 # Demo 
@@ -116,8 +123,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 # Code 
 [Semester 1](https://github.com/SensehacK/health-sense) <br/>
-
-[Semester 2]()
+[Semester 2](https://github.com/SensehacK/health-sense)
 
 ***
 # Presentation
