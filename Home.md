@@ -106,10 +106,10 @@ Smart mobile devices are one of the best gifts of technology! The most important
 
 ## Semester 2
 
-[Sprint 1 Log]() <br/>
-[Sprint 2 Log]() <br/>
-[Sprint 3 Log]() <br/>
-[Sprint 4 Log]()
+[Sprint 1 Log](https://drive.google.com/file/d/1Ne8kxRX9yUWN8ziEYqv4ITdvWEJ3IdWW/view?usp=sharing) <br/>
+[Sprint 2 Log](https://drive.google.com/file/d/1pLSUaa1RywiMP7nEPr9RTz8X7HXq2ZCR/view?usp=sharing) <br/>
+[Sprint 3 Log](https://drive.google.com/file/d/1Vkz307bJ9SAhj0mfzXsldf4BI3QzBqnl/view?usp=sharing) <br/>
+[Sprint 4 Log](https://drive.google.com/file/d/1oD0gbJdg0CoFwY0cmxFZy9Ij803BJCCW/view?usp=sharing)
 
 
 
