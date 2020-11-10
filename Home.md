@@ -106,12 +106,16 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 
 # Demo 
-[Semester-1 Demo](https://drive.google.com/file/d/1UtF0QcYmXlqvG0OCsrK-Cj0vYBsSy7xE/view?usp=sharing)
+[Semester-1 Demo](https://drive.google.com/file/d/1UtF0QcYmXlqvG0OCsrK-Cj0vYBsSy7xE/view?usp=sharing) <br/>
+
+[Semester-2 Demo]
 
 ***
 
 # Code 
-[Semester 1](https://github.com/SensehacK/health-sense)
+[Semester 1](https://github.com/SensehacK/health-sense) <br/>
+
+[Semester 2]
 
 ***
 # Presentation
@@ -122,12 +126,24 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 ### Semester II
 [Presentation 1]()<br/>
+[Presentation 2]()<br/>
+[Presentation 3]()<br/>
+[Presentation 4]()<br/>
 ***
 # Presentation Demo
 
+## Semester I
 
 [Presentation 2](https://learn-us-east-1-prod-fleet01-xythos.s3.amazonaws.com/5c0e944292c0d/5706869?response-cache-control=private%2C%20max-age%3D21600&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27Team-4.mp4&response-content-type=video%2Fmp4&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20200520T180000Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PLTYPZRQMY%2F20200520%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=25957d6b7bee10a06ec93704df989db139590630307c30653d778fb01fc3bd67)<br/>
 [Presentation 4](https://learn-us-east-1-prod-fleet01-xythos.s3.amazonaws.com/5c0e944292c0d/6399061?response-cache-control=private%2C%20max-age%3D21600&response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27team4.mp4&response-content-type=video%2Fmp4&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20200520T180000Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PLTYPZRQMY%2F20200520%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=9a680ccb3fd263da4da24c5d6e6c78042d9719488969018972adca40ca84fdc6)
+
+## Semester II
+
+[Presentation 1](https://www.youtube.com/watch?v=d8uICq2NisY&t=10s)<br/>
+[Presentation 2](https://www.youtube.com/watch?v=ypR1fS_5hJ4)<br/>
+[Presentation 3]()<br/>
+[Presentation 4]()<br/>
+
 
 ***
 
