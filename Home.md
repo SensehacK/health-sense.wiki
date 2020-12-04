@@ -41,7 +41,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 # User Manual
 [IOS User Manual](https://drive.google.com/file/d/1qKC_I8iuSVRLugpVgRAdwcK3ddBow0Mp/view?usp=sharing)<br/>
-[Android User Manual]()
+[Android User Manual](https://drive.google.com/file/d/1tMhQ9HQOsmmXOCzmLV-NF0tqRJyvmY-V/view?usp=sharing)
 ***
 # Initial Product Backlog
 [Product Backlog](https://drive.google.com/file/d/1YjT6pKYABhiBbK1Nuems3JoRModUqnWP/view?usp=sharing)
