@@ -40,7 +40,7 @@ Smart mobile devices are one of the best gifts of technology! The most important
 [Idea Proposal](https://docs.google.com/document/d/1VVHw_LQdFTDCdGlpyPXpz9PZ9qBjMmZLYSInS0Lc_M8/edit?usp=sharing)
 ***
 # User Manual
-[IOS User Manual]()
+[IOS User Manual](https://drive.google.com/file/d/1qKC_I8iuSVRLugpVgRAdwcK3ddBow0Mp/view?usp=sharing)<br/>
 [Android User Manual]()
 ***
 # Initial Product Backlog
