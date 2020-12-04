@@ -113,8 +113,10 @@ Smart mobile devices are one of the best gifts of technology! The most important
 ***
 
 # Code 
-[Semester 1](https://github.com/SensehacK/health-sense) <br/>
-[Semester 2](https://github.com/SensehacK/health-sense)
+## IOS
+[IOS](https://github.com/SensehacK/health-sense) <br/>
+## Android
+[Android](https://github.com/endri969/Health-App)
 
 ***
 # Presentation
