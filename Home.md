@@ -18,7 +18,6 @@
 </a>
 
 <img src="https://github.com/rtrend96/health-sense/blob/master/photo/man.jpg"  width="150" height="150" />
-<img src="https://github.com/rtrend96/health-sense/blob/master/photo/rrr.JPG"  width="150" height="150" />
 
 </div>
 
@@ -27,7 +26,6 @@
 * Endri Zylali (Android Developer, Back-end Developer)
 * Kautilya Save (iOS Developer, Architecture)
 * Manasi Tayade (Business Analyst, Designer)
-* Rushikesh Nage(Project Manager, Scrum Master, QA Engineer)
 ***
 
 # App Description
